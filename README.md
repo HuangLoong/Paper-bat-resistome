@@ -43,4 +43,4 @@ Companion analysis code and scripts for the study: *Strain-level genetic context
 ## TODO
 
 - [x] License: 本仓库采用 MIT 许可证（见 [LICENSE](LICENSE)）
-- [ ] 公开仓库前请再次核对是否包含敏感路径信息
+- [x] 已核对：仓库仅含服务器文件路径与 conda 环境名，无密码/token/账号凭据

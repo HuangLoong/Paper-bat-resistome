@@ -127,4 +127,4 @@ bash fastp_qc.sh -i /path/to/air_data -o /path/to/01_fastp_qc -1 "_1.fq.gz" -2 "
 ## TODO
 
 - [x] License: MIT（见仓库根目录 [LICENSE](../LICENSE)）
-- [ ] 论文发表后如需公开仓库，请再次核对是否包含敏感数据路径
+- [x] 已核对：无密码/token/账号凭据，仅含服务器文件路径与环境名
