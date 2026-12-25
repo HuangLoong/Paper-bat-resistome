@@ -1,0 +1,12 @@
+# FUSE 文件系统同步产生的临时占位文件
+.fuse_hidden*
+
+# R/Python 运行临时文件
+.Rhistory
+.RData
+__pycache__/
+*.pyc
+Rplots.pdf
+
+# 分析过程输出（仅提交脚本与元数据，不提交中间结果）
+*.log
