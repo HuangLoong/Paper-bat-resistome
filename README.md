@@ -1,6 +1,7 @@
 # Paper-bat-resistome
 
 Companion analysis code and scripts for the study: *Strain-level genetic context reveals the transmission of emerging contaminants across foraging areas and bat roosts.*
+<img width="3002" height="1278" alt="Long&#39;s First Illustration300dpi" src="https://github.com/user-attachments/assets/17f2c614-09ad-4a77-bc25-ab40976acab7" />
 
 营养级传递（Trophic transfer）项目论文分析的完整代码库，
 涵盖从原始测序数据预处理到统计分析与绘图的全部流程。
