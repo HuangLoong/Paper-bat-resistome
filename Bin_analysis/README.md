@@ -143,5 +143,5 @@ bash Metachip_HGT_analysis.sh -i /path/to/dereplicated_genomes \
 
 ## TODO
 
-- [ ] 补充 License 信息
+- [x] License: MIT（见仓库根目录 [LICENSE](../LICENSE)）
 - [ ] 论文发表后如需公开仓库，请再次核对是否包含敏感数据路径
